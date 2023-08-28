@@ -12,9 +12,9 @@ If node-red is not already installed visit the [NODE-red website](https://nodere
 
 With node red runnning you can add the SIP nodes to the node-red palette.  
 1.  Open the ☰ menu and select **Manage palette**
-2. click the Install tab and search for SIP or irrigation.
-3. You should find an module named @sip-irrigation/node-red-sip-irrigation-nodes
-4. click install
+2. click the **Install** tab and search for **SIP** or **irrigation**.
+3. You should find an module named **@sip-irrigation/node-red-sip-irrigation-nodes**
+4. click **install**
 
 Once the SIP nodes are installed you can optionally import the example flows for some or all SIP nodes.
 
@@ -26,7 +26,7 @@ Once the SIP nodes are installed you can optionally import the example flows for
 
 **Note:** Some of the SIP examples include **Dashboard nodes**. To use those examples you should have the **node-red-dashboard** nodes installed.
 
-If node-red is running on a system other than the raspberry Pi that SIP in on, you will need to edit the **Node-red URL** at the bottom of the **NODE-RED SETTINGS** page on the SIP system. it should be in the form:\
+If node-red is running on a system other than the raspberry Pi that SIP in on, you will need to edit the **Node-red URL** field at the bottom of the **NODE-RED SETTINGS** page on the SIP system. it should be in the form:\
 http://[URL of the system nod-red in running on]:1880/node-red
 
 This will allow SIP to send messages to node-red.
