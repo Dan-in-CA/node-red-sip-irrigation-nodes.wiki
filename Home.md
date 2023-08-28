@@ -7,7 +7,7 @@ You can create flows to add features such as a simple timer to turn on lights at
 You could experiment with weather based irrigation management algorythms or whatever you like.\
 The extension uses HTTP POST requests to send commands to SIP and HTTP GET requests to receive data from SIP.  
 ## Getting started
-You must have node-red installed on the Raspberry pi running SIP (recomemended) or another system on your local network.\
+You must have node-red installed. It can be on the Raspberry pi running SIP (recomemended) or another system on your local network.\
 If node-red is not already installed visit the [NODE-red website](https://nodered.org/docs/getting-started/raspberrypi) and follow the instructions found there.  
 
 With node red runnning you can add the SIP nodes to the node-red palette.  
@@ -20,17 +20,17 @@ Once the SIP nodes are installed you can optionally import the example flows for
 
 1. From the ☰ menu select **import**
 2. In the **import nodes** window that opens click **Examples**
-3. Expand the @sip-irrigation/node-red-sip-irrigation-nodes flow by clicking the name.
+3. Expand the @sip-irrigation/node-red-sip-irrigation-nodes flow by clicking it.
 4. Choose **current flow** or **new flow** near the bottom of the window.
 4. Select an example you wish to import and click **Import**
 
 **Note:** Some of the SIP examples include **Dashboard nodes**. To use those examples you should have the **node-red-dashboard** nodes installed.
 
-If node-red is running on a system other than the raspberry Pi that SIP in on, you will need to edit the **Node-red URL** field at the bottom of the **NODE-RED SETTINGS** page on the SIP system. it should be in the form:\
-**http://[URL of the system nod-red in running on]:1880/node-red**
+#### If node-red is running on a system other than the raspberry Pi that SIP in on
+1. You will need to edit the http request nodes in the examples and replace **localhost/jsin** in the URL field with **[URL of SIP]/jsin**.
 
-The **http request** nodes in the examples are set to work with node-red running on the same system as SIP. If you are running node-red on a defferent system you will need to edit the http request nodes and replace **localhost/jsin** in the URL field with **[URL of sIP]/jsin**.
-
+ 2. you will need to edit the **Node-red URL** field at the bottom of the **NODE-RED SETTINGS** page on the SIP system. it should be in the form:\
+**http://[URL of the system nod-red in running on]:1880/node-red**  
 This will allow SIP to send messages to node-red.
 
 
