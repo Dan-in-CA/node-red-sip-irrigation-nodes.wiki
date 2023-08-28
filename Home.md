@@ -27,7 +27,9 @@ Once the SIP nodes are installed you can optionally import the example flows for
 **Note:** Some of the SIP examples include **Dashboard nodes**. To use those examples you should have the **node-red-dashboard** nodes installed.
 
 If node-red is running on a system other than the raspberry Pi that SIP in on, you will need to edit the **Node-red URL** field at the bottom of the **NODE-RED SETTINGS** page on the SIP system. it should be in the form:\
-http://[URL of the system nod-red in running on]:1880/node-red
+**http://[URL of the system nod-red in running on]:1880/node-red**
+
+The **http request** nodes in the examples are set to work with node-red running on the same system as SIP. If you are running node-red on a defferent system you will need to edit the http request nodes and replace **localhost/jsin** in the URL field with **[URL of sIP]/jsin**.
 
 This will allow SIP to send messages to node-red.
 
