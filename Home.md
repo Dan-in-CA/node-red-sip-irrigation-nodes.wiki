@@ -20,7 +20,7 @@ Once the SIP nodes are installed you can optionally import the example flows for
 
 1. From the ☰ menu select **import**
 2. In the **import nodes** window that opens click **Examples**
-3. Expand the @sip-irrigation/node-red-sip-irrigation-nodes flow by clicking it.
+3. Expand the **@sip-irrigation/node-red-sip-irrigation-nodes** flow by clicking it.
 4. Choose **current flow** or **new flow** near the bottom of the window.
 4. Select an example you wish to import and click **Import**
 
@@ -37,6 +37,6 @@ This will allow SIP to send messages to node-red.
 For easy communication with sensors and other devices you may also find an MQTT broker such as **Mosquitto** to be very useful.
 
 ## For advanced users
-It is possible to use node-red to read and write most of SIP's control variables. This is detailed in the [**advanced_help**](advanced_help) page.
+It is possible to use node-red to read and write most of SIP's control variables. This is detailed on the [**advanced_help**](advanced_help) page.
 
 
