@@ -26,13 +26,14 @@ Once the SIP nodes are installed you can optionally import the example flows for
 
 **Note:** Some of the SIP examples include **Dashboard nodes**. To use those examples you should have the **node-red-dashboard** nodes installed.
 
+**Note:** The **Node-red URL** field at the bottom of the **NODE-RED SETTINGS** page should be **http://localhost:1880/node-red**.
+This will allow SIP to send messages to node-red.
+
 #### If node-red is running on a system other than the raspberry Pi that SIP in on
 1. You will need to edit the http request nodes in the examples and replace **localhost/jsin** in the URL field with **[URL of SIP]/jsin**.
 
- 2. you will need to edit the **Node-red URL** field at the bottom of the **NODE-RED SETTINGS** page on the SIP system. it should be in the form:\
+ 2. you will also need to edit the **Node-red URL** field at the bottom of the **NODE-RED SETTINGS** page on the SIP system. it should be in the form:\
 **http://[URL of the system nod-red in running on]:1880/node-red**  
-This will allow SIP to send messages to node-red.
-
 
 For easy communication with sensors and other devices you may also find an MQTT broker such as **Mosquitto** to be very useful.
 
