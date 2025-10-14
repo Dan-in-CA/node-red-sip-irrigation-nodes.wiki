@@ -26,7 +26,7 @@ Once the SIP nodes are installed you can optionally import the example flows for
 
 **Note:** Some of the SIP examples include **Dashboard nodes**. To use those examples you should have the **node-red-dashboard** nodes installed.
 
-**Note:** The **Node-red URL** field at the bottom of the **NODE-RED SETTINGS** page should be **http://localhost:1880/node-red**.
+**Note:** The **Node-red URL** field at the bottom of the **NODE-RED SETTINGS** page should be **`http://localhost:1880/node-red`**.
 This will allow SIP to send messages to node-red.
 
 #### If node-red is running on a system other than the raspberry Pi that SIP in on
