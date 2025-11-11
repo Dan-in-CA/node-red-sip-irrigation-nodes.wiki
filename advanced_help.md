@@ -125,7 +125,7 @@ Index numbers are counted starting from 0.
 
 **Turn "sd" bits on or off in a byte (bit flags)**  
 **{"sd":"\<name\>", "bit":{"1":1, "2":0, "3":1}}**  
-The SIP Settings Dictionaary includes a few variables that store boolean values as bits in a byte (bit flags.). These are settings on the stations page that have check boxes as input. They are listed in gv\_reterence.txt as:
+The SIP Settings Dictionaary includes a few variables that store boolean values as bits in a byte (bit flags.). These are settings in the stations section of the Options page that have check boxes as input. They are listed in gv\_reterence.txt as:
 
 *   ir (ignore rain)
 *   iw (ignore plugin adjustments and water level)
